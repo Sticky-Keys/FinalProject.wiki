@@ -1,9 +1,9 @@
 ## Meetings:
 * In and around class times for "housekeeping"
 * Individually in small groups as needed for implementation
-** UI planning
-** DB implementation
-** Diagram creation
+  * UI planning
+  * DB implementation
+  * Diagram creation
 
 ## Roadmap:
 ### General: Jordan & Sijae & Eva
