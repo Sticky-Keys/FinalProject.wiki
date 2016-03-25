@@ -3,19 +3,19 @@
 * Individually in small groups as needed for implementation
 * Specifically for UI planning, DB implementation, and diagram creation
 
-## Links:
-### General: 
+## Roadmap:
+### General: Jordan & Sijae & Eva
 1. Sprint documentation
 2. Azure is setup
 3. GitHub Repo organization
 
-### Database:
+### Database: Sijae
 1. ERD finalized
 2. DDL created
-3. DB Implemented and Seed Data completed
+3. DB Implemented, and Seed Data backlogged
 
-### User Interface:
+### User Interface: Matt & Duncan
 1. Application UI renderings
 
-### Testing and Documentation:
+### Testing and Documentation: Jordan & Sijae & Dillon 
 1. Document and develop testing scenarios
