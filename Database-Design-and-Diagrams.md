@@ -1,6 +1,6 @@
 ## ERD
-![](FinalProject/facedin-erd.png)
+![](Sticky-Keys/FinalProject/facedin-erd.png)
 
 
 ## DDL
-![](FinalProject/facedin-ddl.png)
+![](Sticky-Keys/FinalProject/facedin-ddl.png)
