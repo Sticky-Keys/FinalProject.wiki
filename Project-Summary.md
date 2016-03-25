@@ -2,7 +2,7 @@
 
 Our goal is to create a system similar to that of LinkedIn, allowing individuals to create profiles and connect via shared interests, jobs, institutions, etc. 
 
-***
+****
 
 ### Summary
 
