@@ -1,6 +1,6 @@
 ## ERD
-![](GitHub.com/Sticky-Keys/FinalProject/facedin-erd.png)
+![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/facedin-erd.png)
 
 
 ## DDL
-![](GitHub.com/Sticky-Keys/FinalProject/facedin-ddl.png)
+![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/facedin-ddl.png)
