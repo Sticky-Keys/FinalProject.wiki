@@ -5,7 +5,7 @@
   * DB implementation
   * Diagram creation
 
-*Sprint 1 Kickoff Meeting Information:
+* Sprint 1 Kickoff Meeting Information:
 Format: In-person
 Location: Strickland 210, MU Campus
 Time: 2:00PM
