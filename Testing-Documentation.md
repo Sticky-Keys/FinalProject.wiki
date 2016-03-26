@@ -1,6 +1,6 @@
 ### Purpose
 
-The purpose of testing the software is to ensure that it meets all of our stated requirements. It also protects the application from added "features" and bugs. Here we map out how we plan to test our software.
+The purpose of testing the software is to ensure that it meets all of our stated requirements. It also protects the application from acquiring added "features" and removes bugs. Here we map out how we plan to test our software. A table 
 
 ## Unit Testing
 
@@ -43,3 +43,10 @@ This will come into play after changes have been made to the application. Regres
 ## User Acceptance Testing
 
 This form of testing allows us to see if our application actually met the requirements that were laid out or not. We plan to allow a few individuals who did not develop this application to test the functionality of it via actual use. Ideally, these individuals would not be software developers. (This gives us better feedback of general usability.) We would like to have other developers view our progress along the way to give us feedback about our implementation.
+
+We plan to prompt users with questions similar to these as they visit each page:
+   "What do you think this page is for?"
+   "Is there anything you find frustrating?"
+   "Is there anything you like or find interesting?"
+   "Do you feel something is missing, or that some element on the page is unnecessary?"
+
