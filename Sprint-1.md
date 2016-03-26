@@ -6,10 +6,10 @@
   * Diagram creation
 
 * Sprint 1 Kickoff Meeting Information:
-Format: In-person
-Location: Strickland 210, MU Campus
-Time: 2:00PM
-Attendees: Sijae, Jordan, Dillon, Duncan, Eva, Matt
+  * Format: In-person
+  * Location: Strickland 210, MU Campus
+  * Time: 2:00PM
+  * Attendees: Sijae, Jordan, Dillon, Duncan, Eva, Matt
 
 ## Roadmap:
 (lead is marked with a *)
