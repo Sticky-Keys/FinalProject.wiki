@@ -5,8 +5,17 @@
   * DB implementation
   * Diagram creation
 
+*Sprint 1 Kickoff Meeting Information:
+Format: In-person
+Location: Strickland 210, MU Campus
+Time: 2:00PM
+Attendees: Sijae, Jordan, Dillon, Duncan, Eva, Matt
+
 ## Roadmap:
-### General: Jordan & Sijae & Eva
+(lead is marked with a *)
+
+
+### General: Jordan, Sijae, Eva*
 1. Sprint documentation
 2. Azure is setup
 3. GitHub Repo organization
@@ -16,8 +25,8 @@
 2. DDL created
 3. DB Implemented, and Seed Data backlogged
 
-### User Interface: Matt & Duncan
+### User Interface: Matt* & Duncan
 1. Application UI renderings
 
-### Testing and Documentation: Jordan & Sijae & Dillon 
+### Testing and Documentation: Jordan & Sijae & Dillon* 
 1. Document and develop testing scenarios
