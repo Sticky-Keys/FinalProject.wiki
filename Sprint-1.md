@@ -14,7 +14,7 @@
 * Sprint 2 Kickoff Meeting Information:
   * Format: In-person
   * Location: Ellis Library 151-F
-  * Time: 2:00PM
+  * Time: 2:00PM  -  04/07/16
   * Attendees: Sijae, Jordan, Dillon, Duncan, Eva, Matt
 
 ## Roadmap:
