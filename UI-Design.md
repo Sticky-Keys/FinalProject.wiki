@@ -1,4 +1,4 @@
-# FacedIn User Interface
+# LinkedIn Sr. User Interface
 This page denotes our intended user interface renderings.
 
 ### Design:
