@@ -3,7 +3,7 @@
 
 
 ## DDL
-`/* DDL for LinkedInSenior */
+`/* DDL for LinkedInSenior */'
 
 DROP TABLE IF EXISTS
   user_to_user_connection;
