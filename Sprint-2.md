@@ -42,3 +42,15 @@
 
 ### Testing and Documentation: Jordan & Sijae & Dillon* 
 1. Document and develop testing scenarios
+
+
+## Sprint 1 Backlog:
+- Our ERD needed to include a few more details. Eva was responsible for this in Sprint 1. Responsibility for the task did not change. 
+
+- Our test cases were incorrectly labeled and too general in some instances. Dillon was responsible for this in Sprint 1. Responsibility for the task did not change.
+
+- We needed more UI drawings, some of which needed to be updated still, in our documentation. Matt and Duncan were responsible for this in Sprint 1. Responsibility for the task did not change. 
+
+- The SQL needed to be changed slightly to more closely fit what we were implementing. Sijae was responsible for this in Sprint 1. Responsibility for the task did not change. 
+
+- The overall scope of our project had not been fully determined which was largely responsible for the other items in our backlog. This was a group decision. 
