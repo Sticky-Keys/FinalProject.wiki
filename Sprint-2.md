@@ -22,7 +22,7 @@
   * Time: 4:30PM-12:00AM  -  04/10/16
   * Attendees: Sijae, Jordan, Eva, Duncan, Matt
 
-## Roadmap:
+## Milestones & Roadmap:
 (lead is marked with a *)
 
 
