@@ -29,7 +29,7 @@ community-profile-owner-view
 favorites-page
 ![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/favorites-page.png)
 ***
-friend-page
+friends-page
 ![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/friends-page.png)
 ***
 search-page
