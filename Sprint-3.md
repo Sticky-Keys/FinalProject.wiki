@@ -1,8 +1,4 @@
 ## Meetings:
-* Individually in small groups as needed for implementation
-  * UI planning (adjustments from Sprint 1)
-  * DB implementation (adjustments from Sprint 1)
-  * Diagram creation (adjustments from Sprint 1)
 
 * Sprint 3 Kickoff Meeting Information:
   * Format: In-person
