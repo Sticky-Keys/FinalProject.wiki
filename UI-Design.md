@@ -1,8 +1,8 @@
 # LinkedIn Sr. User Interface
 This page denotes our intended user interface renderings.
 
-### Design:
-Matt Gillespie - Duncan Doll
+## Design:
+### Matt Gillespie - Duncan Doll
 
 
 login-page
