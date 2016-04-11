@@ -41,6 +41,5 @@ send-info-messaging
 post-community-opening
 ![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/post-community-opening.png)
 
-Button Calls
-https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/LinkedInSrButtonCalls.pdf
+[Button Calls](FinalProject/LinkedInSrButtonCalls.pdf)
 
