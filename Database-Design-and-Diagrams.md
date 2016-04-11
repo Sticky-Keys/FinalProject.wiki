@@ -5,7 +5,7 @@
 ## DDL
 `
 /* DDL for LinkedInSenior */
-​
+
 DROP TABLE IF EXISTS
   user_to_user_connection;
 CREATE TABLE user_to_user_connection(
@@ -13,7 +13,8 @@ CREATE TABLE user_to_user_connection(
   user2_id bigint REFERENCES user(user_id) ON DELETE CASCADE,
   PRIMARY KEY(user1_id, user2_id)
 ) ENGINE = INNODB;
-​
+
+
 CREATE TABLE IF NOT EXISTS user(
   user_id bigint PRIMARY KEY NOT NULL,
   username varchar(30) NOT NULL,
@@ -32,7 +33,7 @@ CREATE TABLE IF NOT EXISTS user(
   edit_mode boolean, /* this is set when the user logs in. that way no other user can edit your stuff. */
   pword varchar(50) NOT NULL
 ) ENGINE = INNODB;
-​
+
 DROP TABLE IF EXISTS
   authentication;
 CREATE TABLE authentication(
@@ -43,7 +44,8 @@ CREATE TABLE authentication(
   FOREIGN KEY (id) REFERENCES user(user_id)
   ON DELETE CASCADE
 ) ENGINE = INNODB;
-​
+
+
 CREATE TABLE IF NOT EXISTS community(
   community_id bigint PRIMARY KEY NOT NULL,
   path varchar(100),
@@ -54,7 +56,8 @@ CREATE TABLE IF NOT EXISTS community(
   awards varchar(5000),
   interest_groups varchar(5000)
 ) ENGINE = INNODB;
-​
+
+
 DROP TABLE IF EXISTS
   feature_community;
 CREATE TABLE feature_community(
@@ -62,7 +65,8 @@ CREATE TABLE feature_community(
   community_id bigint REFERENCES community ON DELETE CASCADE,
   PRIMARY KEY(id, community_id)
 ) ENGINE = INNODB;
-​
+
+
 DROP TABLE IF EXISTS
   feature_user;
 CREATE TABLE feature_user(
@@ -70,7 +74,8 @@ CREATE TABLE feature_user(
   user_id bigint REFERENCES user ON DELETE CASCADE,
   PRIMARY KEY(id, user_id)
 ) ENGINE = INNODB;
-​
+
+
 DROP TABLE IF EXISTS
   messages;
 CREATE TABLE messages(
@@ -79,14 +84,16 @@ CREATE TABLE messages(
   email varchar(100) REFERENCES user(email) ON DELETE CASCADE,
   phone_number varchar(15) REFERENCES user(phone_number) ON DELETE CASCADE
 ) ENGINE = INNODB;
-​
+
+
 DROP TABLE IF EXISTS
   feature;
 CREATE TABLE feature(
   id bigint NOT NULL PRIMARY KEY,
   name varchar(50)
 ) ENGINE = INNODB;
-​
+
+
 DROP TABLE IF EXISTS
   reviews;
 CREATE TABLE reviews(
@@ -97,7 +104,8 @@ CREATE TABLE reviews(
   rating int,
   FOREIGN KEY (id) REFERENCES community(community_id) ON DELETE CASCADE
 ) ENGINE = INNODB;
-​
+
+
 DROP TABLE IF EXISTS
   favorites;
 CREATE TABLE favorites(
@@ -107,14 +115,16 @@ CREATE TABLE favorites(
   notes varchar(5000),
   FOREIGN KEY (id) REFERENCES user(user_id) ON DELETE CASCADE
 ) ENGINE = INNODB;
-​
+
+
 DROP TABLE IF EXISTS
   interests;
 CREATE TABLE interests(
   title varchar (50),
   interest_id bigint PRIMARY KEY NOT NULL
 ) ENGINE = INNODB;
-​
+
+
 DROP TABLE IF EXISTS
   community_interests;
 CREATE TABLE community_interests(
@@ -122,7 +132,8 @@ CREATE TABLE community_interests(
   interest_id bigint REFERENCES interests ON DELETE CASCADE,
   PRIMARY KEY(community_id, interest_id)
 ) ENGINE = INNODB;
-​
+
+
 DROP TABLE IF EXISTS
   user_interests;
 CREATE TABLE user_interests(
@@ -130,7 +141,8 @@ CREATE TABLE user_interests(
   interest_id bigint REFERENCES interests ON DELETE CASCADE,
   PRIMARY KEY(user_id, interest_id)
 ) ENGINE = INNODB;
-​
+
+
 DROP TABLE IF EXISTS
   messages_community_user;
 CREATE TABLE messages_community_user(
@@ -142,7 +154,8 @@ CREATE TABLE messages_community_user(
   FOREIGN KEY (user_id) REFERENCES user(user_id) ON DELETE CASCADE,
   FOREIGN KEY (message_id) REFERENCES messages(message_id) ON DELETE CASCADE
 ) ENGINE = INNODB;
-​
+
+
 DROP TABLE IF EXISTS
   user_user_message;
 CREATE TABLE user_user_message(
