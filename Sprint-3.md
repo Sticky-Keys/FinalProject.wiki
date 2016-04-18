@@ -31,9 +31,10 @@
 1. Updated certain tables with new attributes
 2. Wrote insert statements for these new attributes
 
-### User Interface: Matt* & Duncan
+### User Interface: Matt* & Duncan & Sijae
 1. Web design framework
 2. Web development programming
+3. Debug the max connection error to the database
 
 ### Testing and Documentation: Dillon* 
 1. Document and develop testing scenarios
