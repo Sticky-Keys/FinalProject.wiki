@@ -2,9 +2,9 @@
 ![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/LinkInSenior.png)
 
 ## DDL
-![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/DDL-1.png)
-![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/DDL-2.png)
-![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/DDL-3.png)
+![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/DDL/DDL-1.png)
+![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/DDL/DDL-2.png)
+![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/DDL/DDL-3.png)
 
 
 # Explanation
