@@ -36,10 +36,10 @@ search-page
 ![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/UI/search-page.png)
 ***
 send-info-messaging
-![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/send-info-messaging.png)
+![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/UI/send-info-messaging.png)
 ***
 post-community-opening
-![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/post-community-opening.png)
+![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/UI/post-community-opening.png)
 
 Screen Button Calls
 
