@@ -1,5 +1,5 @@
 ## ERD
-![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/LinkInSenior.png)
+![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/DDL/LinkInSenior.png)
 
 ## DDL
 ![](https://raw.githubusercontent.com/Sticky-Keys/FinalProject/master/DDL/DDL-1.png)
